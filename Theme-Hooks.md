@@ -82,14 +82,14 @@ This hook fires in the footer template just before the opening `<footer>` tag. T
 
 ***alcatraz_footer***
 
-
+This is the primary hook used to output all content inside the `<footer>` tag. It is the only hook inside the `<footer>` tag, so it the hook to use to output any custom footer content. The footer widget areas and the footer_bottom content are output on this hook.
 
 ***alcatraz_after_footer***
 
-
+This hook fires in the footer template just after the closing `</footer>` tag and just before the the closing `<div>` tag that wraps the page content. This is the last hook that should be used to output content on the page.
 
 ***alcatraz_after***
 
-
+This hook fires in the footer template after the closing `</div>` tag that wraps the page content and just before the call to wp_footer. Because this hook is outside of the page wrapper, it should not be used to output any content that is visible on the screen. Much like wp_footer, this hook can be used to output scripts and other non-visible content and reset things.
 
 **Filters:**
